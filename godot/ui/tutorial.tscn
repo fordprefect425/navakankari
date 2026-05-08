@@ -1,0 +1,58 @@
+[gd_scene load_steps=2 format=3 uid="uid://tutorial_overlay"]
+
+[ext_resource type="Script" path="res://ui/tutorial.gd" id="1_tut"]
+
+[node name="Tutorial" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_tut")
+
+[node name="Panel" type="PanelContainer" parent="."]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -400.0
+grow_vertical = 0
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ProgressBar" type="ProgressBar" parent="Panel/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 6)
+min_value = 0.0
+max_value = 1.0
+value = 0.0
+show_percentage = false
+
+[node name="StepLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Place Your Pebbles"
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.95, 0.80, 0.30, 1.0)
+
+[node name="BodyLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+autowrap_mode = 3
+text = "Tap any empty point to place a pebble."
+theme_override_font_sizes/font_size = 17
+
+[node name="Buttons" type="HBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+alignment = 2
+
+[node name="SkipButton" type="Button" parent="Panel/VBox/Buttons"]
+layout_mode = 2
+text = "Skip tutorial"
+theme_override_font_sizes/font_size = 15
+
+[node name="Spacer" type="Control" parent="Panel/VBox/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="NextButton" type="Button" parent="Panel/VBox/Buttons"]
+layout_mode = 2
+custom_minimum_size = Vector2(180, 60)
+text = "Next  →"
+theme_override_font_sizes/font_size = 18

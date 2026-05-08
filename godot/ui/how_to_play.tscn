@@ -1,0 +1,62 @@
+[gd_scene load_steps=2 format=3 uid="uid://how_to_play"]
+
+[ext_resource type="Script" path="res://ui/how_to_play.gd" id="1_htp"]
+
+[node name="HowToPlay" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_htp")
+
+[node name="BG" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.13, 0.11, 0.10, 1.0)
+mouse_filter = 2
+
+[node name="TopBar" type="HBoxContainer" parent="."]
+layout_mode = 1
+offset_right = 1080.0
+offset_bottom = 120.0
+custom_minimum_size = Vector2(1080, 120)
+theme_override_constants/separation = 0
+
+[node name="BackButton" type="Button" parent="TopBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(120, 120)
+text = "←"
+theme_override_font_sizes/font_size = 28
+
+[node name="TitleLabel" type="Label" parent="TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "How to Play"
+theme_override_font_sizes/font_size = 24
+theme_override_colors/font_color = Color(0.95, 0.75, 0.10, 1.0)
+vertical_alignment = 1
+horizontal_alignment = 1
+
+[node name="Divider" type="ColorRect" parent="."]
+layout_mode = 1
+offset_top = 120.0
+offset_right = 1080.0
+offset_bottom = 122.0
+color = Color(0.45, 0.28, 0.08, 0.6)
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+offset_top = 122.0
+offset_right = 1080.0
+offset_bottom = 1920.0
+
+[node name="VBox" type="VBoxContainer" parent="Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(1040, 0)
+theme_override_constants/separation = 2

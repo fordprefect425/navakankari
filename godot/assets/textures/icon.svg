@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Navakankari icon: three concentric squares with cross connectors -->
+  <rect width="128" height="128" fill="#2D1A0A"/>
+  <!-- Outer square -->
+  <rect x="8" y="8" width="112" height="112" fill="none" stroke="#C8882A" stroke-width="4"/>
+  <!-- Middle square -->
+  <rect x="30" y="30" width="68" height="68" fill="none" stroke="#C8882A" stroke-width="4"/>
+  <!-- Inner square -->
+  <rect x="52" y="52" width="24" height="24" fill="none" stroke="#C8882A" stroke-width="4"/>
+  <!-- Cross connectors: top -->
+  <line x1="64" y1="8" x2="64" y2="30" stroke="#C8882A" stroke-width="4"/>
+  <!-- Cross connectors: bottom -->
+  <line x1="64" y1="98" x2="64" y2="120" stroke="#C8882A" stroke-width="4"/>
+  <!-- Cross connectors: left -->
+  <line x1="8" y1="64" x2="30" y2="64" stroke="#C8882A" stroke-width="4"/>
+  <!-- Cross connectors: right -->
+  <line x1="98" y1="64" x2="120" y2="64" stroke="#C8882A" stroke-width="4"/>
+  <!-- Inner cross connectors -->
+  <line x1="64" y1="30" x2="64" y2="52" stroke="#C8882A" stroke-width="4"/>
+  <line x1="64" y1="76" x2="64" y2="98" stroke="#C8882A" stroke-width="4"/>
+  <line x1="30" y1="64" x2="52" y2="64" stroke="#C8882A" stroke-width="4"/>
+  <line x1="76" y1="64" x2="98" y2="64" stroke="#C8882A" stroke-width="4"/>
+  <!-- Three pebbles (white player, sample arrangement) -->
+  <circle cx="64" cy="8" r="6" fill="#F0EAD6"/>
+  <circle cx="64" cy="64" r="6" fill="#F0EAD6"/>
+  <circle cx="8" cy="64" r="6" fill="#1A0A04"/>
+</svg>

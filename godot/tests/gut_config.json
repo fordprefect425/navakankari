@@ -1,0 +1,16 @@
+{
+  "dirs": ["res://tests/"],
+  "prefix": "test_",
+  "suffix": ".gd",
+  "include_subdirectories": true,
+  "double_strategy": "partial",
+  "log_level": 1,
+  "should_maximize": false,
+  "compact_mode": false,
+  "ignore_pause": false,
+  "select_script": null,
+  "tests": [],
+  "color_output": true,
+  "junit_xml_file": "",
+  "junit_xml_timestamp": false
+}

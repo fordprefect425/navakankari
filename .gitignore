@@ -1,0 +1,30 @@
+# Godot 4 — generated/build artefacts
+godot/.godot/
+godot/.import/
+godot/*.translation
+godot/export_presets.cfg      # use export_presets.cfg.template instead
+godot/build/
+
+# Godot addons managed by assetlib / manual copy — exclude their generated files
+godot/addons/gut/.godot/
+
+# Supabase local dev
+supabase/.branches/
+supabase/.temp/
+supabase/functions/.env        # keep .env.example committed
+
+# Environment / secrets — NEVER commit these
+.env
+.env.local
+*.pem
+service-account-*.json
+google-services.json
+GoogleService-Info.plist
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Editor configs (keep project-level, ignore personal)
+.vscode/settings.json
+.idea/workspace.xml

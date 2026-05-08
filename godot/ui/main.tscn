@@ -1,0 +1,83 @@
+[gd_scene load_steps=5 format=3 uid="uid://b2dgak37y8sbu"]
+
+[ext_resource type="Script" path="res://ui/game_controller.gd" id="1_game_ctrl"]
+[ext_resource type="Script" path="res://ui/board_view.gd" id="2_board"]
+[ext_resource type="Script" path="res://ui/input_controller.gd" id="3_input"]
+[ext_resource type="Script" path="res://ai/ai_worker.gd" id="4_ai"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_game_ctrl")
+
+[node name="BG" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.1, 0.065, 0.04, 1)
+
+[node name="TopBar" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(1080, 140)
+layout_mode = 1
+offset_right = 1080.0
+offset_bottom = 140.0
+
+[node name="OpponentPiecesLeft" type="Label" parent="TopBar"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "●●●●●●●●●"
+
+[node name="OpponentAvatar" type="TextureRect" parent="TopBar"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="TurnLabel" type="Label" parent="TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BoardArea" type="AspectRatioContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 140.0
+offset_bottom = -200.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BoardView" type="Node2D" parent="BoardArea"]
+script = ExtResource("2_board")
+
+[node name="InputController" type="Node" parent="."]
+script = ExtResource("3_input")
+
+[node name="AIWorker" type="Node" parent="."]
+script = ExtResource("4_ai")
+
+[node name="BottomBar" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(1080, 200)
+layout_mode = 1
+offset_top = 1720.0
+offset_right = 1080.0
+offset_bottom = 1920.0
+
+[node name="StatusLabel" type="Label" parent="BottomBar"]
+custom_minimum_size = Vector2(1080, 60)
+layout_mode = 2
+text = "Place your pebbles (9 left)"
+horizontal_alignment = 1
+
+[node name="PlayerPiecesLeft" type="Label" parent="BottomBar"]
+layout_mode = 2
+text = "●●●●●●●●●"
+horizontal_alignment = 1
